@@ -9,3 +9,7 @@ collections:
   prodotti:
     output: true
     permalink: /prodotti/:path/
+
+include:
+  - robots.txt
+  - sitemap.xml
